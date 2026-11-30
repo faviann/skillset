@@ -1,4 +1,5 @@
 # Written by the skill selector. Comments and ordering are not kept.
+faviann/agent-skills:coordinator
 faviann/agent-skills:fav-mode
 faviann/agent-skills:herdr-playbook
 faviann/agent-skills:publish-artifact
